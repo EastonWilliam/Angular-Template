@@ -26,7 +26,7 @@ export class Home {
   housingLocationList: HousingLocationInfo[] = [
     {
       id: 0,
-      name: 'Acme Fresh Start Housing',
+      name: 'Acme Fresh Start House',
       city: 'Chicago',
       state: 'IL',
       photo: `${this.baseUrl}/bernard-hermant-CLKGGwIBTaY-unsplash.jpg`,
